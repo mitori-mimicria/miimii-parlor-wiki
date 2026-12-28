@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YuzuMikan - MiiMii Parlor Strategy Wiki</title>
+<meta name="description" content="YuzuMikan specs, 100% Juice RUSH, reliability tables, the lemon that gives jackpots away, and trivia.">
+<link rel="stylesheet" href="../style.css">
+<!--ALT:BEGIN-->
+<link rel="alternate" hreflang="ja" href="https://mitori-mimicria.github.io/miimii-parlor-wiki/yuzumikan.html">
+<link rel="alternate" hreflang="en" href="https://mitori-mimicria.github.io/miimii-parlor-wiki/en/yuzumikan.html">
+<link rel="alternate" hreflang="ko" href="https://mitori-mimicria.github.io/miimii-parlor-wiki/ko/yuzumikan.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://mitori-mimicria.github.io/miimii-parlor-wiki/zh-hans/yuzumikan.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://mitori-mimicria.github.io/miimii-parlor-wiki/zh-hant/yuzumikan.html">
+<link rel="alternate" hreflang="x-default" href="https://mitori-mimicria.github.io/miimii-parlor-wiki/yuzumikan.html">
+<!--ALT:END-->
+</head>
+<body id="top">
+<div class="site">
+<header class="head">
+<p class="head-name"><a href="index.html">MiiMii Parlor Strategy Wiki</a></p>
+<p class="head-sub">Strategy notes for MiiMii Parlor, a pachinko parlor in VRChat</p>
+<!--LANG:BEGIN-->
+<nav class="lang" aria-label="Language"><a href="../yuzumikan.html" hreflang="ja" lang="ja">日本語</a> | <span class="now" lang="en" aria-current="page">English</span> | <a href="../ko/yuzumikan.html" hreflang="ko" lang="ko">한국어</a> | <a href="../zh-hans/yuzumikan.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> | <a href="../zh-hant/yuzumikan.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
+<!--LANG:END-->
+</header>
+<nav class="tool" aria-label="Tools">[ <a href="index.html">Top</a> ] [ <span class="off">Edit</span> | <span class="off">Diff</span> | <span class="off">History</span> ] [ <a href="index.html#pages">Page list</a> | <a href="index.html#recent">Recent changes</a> | <a href="faq.html">FAQ</a> ]</nav>
+<div class="pr" aria-label="Ads">
+<!-- Ad 1: Milleaf (BOOTH product page) -->
+<div class="pr-item">
+<a class="banner banner-img" href="https://mimicria.booth.pm/items/8957446" target="_blank" rel="noopener"><span class="pr-tag">PR</span><img src="../img/banner-milleaf.png" width="468" height="60" alt="Milleaf: make a book from the VRChat photos you have saved. Photo book app, free trial available (BOOTH)"></a>
+<p class="pr-note">Milleaf is an app made by the author of this site.</p>
+</div>
+<!-- Ad 2: Mimicria Planetarium (VRChat world page) -->
+<div class="pr-item">
+<a class="banner banner-img" href="https://vrchat.com/home/world/wrld_c1abe1a4-a4f7-40de-bcd5-7b3b6c1bd456" target="_blank" rel="noopener"><span class="pr-tag">PR</span><img src="../img/banner-planetarium.png" width="468" height="60" alt="A night journey that never ends. Mimicria Planetarium, a VRChat world"></a>
+<p class="pr-note">Mimicria Planetarium is a VRChat world made by the author of this site.</p>
+</div>
+</div>
+<div class="body">
+<main class="main">
+<p class="lastmod">Last modified: 2026-12-28 (Mon)</p>
+<h1>YuzuMikan</h1>
+<figure class="ref"><img src="../img/yz-machine.jpg" width="480" height="640" alt="The whole YuzuMikan machine: a black wooden frame with citrus-slice lamps on both sides and crates of fruit on the top corners"><figcaption>The whole machine</figcaption></figure>
+<p>The lemon is an early jackpot tell (sakibare). A breakthrough-type ST machine: about half of the heso jackpots go straight into the RUSH (64 spins of ST). It swings harder than anything else in the parlor. Machines 13-16, in the new-machine corner on your right as you come in.</p>
+<div class="contents">
+<p>Contents</p>
+<ul>
+<li><a href="#spec">Specs</a></li>
+<li><a href="#split">Jackpot split</a></li>
+<li><a href="#fu">Futo and densapo</a></li>
+<li><a href="#shoot">How to shoot</a></li>
+<li><a href="#mode">Modes (100% Juice RUSH and jitan)</a></li>
+<li><a href="#yaku">Board and gimmicks</a></li>
+<li><a href="#rel">Reliability tables</a></li>
+<li><a href="#guide">Effects guide</a></li>
+<li><a href="#hidden">Premiums, hidden features and trivia</a></li>
+<li><a href="#data">Data counter</a></li>
+</ul>
+</div>
+
+<h2 id="spec">Specs</h2>
+<table class="spec keep">
+<tbody>
+<tr><th>Jackpot odds</th><td><span class="big">1/268.6</span></td></tr>
+<tr><th>In RUSH</th><td>1/39.2</td></tr>
+<tr><th>RUSH</th><td>64 spins of ST (100% Juice RUSH)</td></tr>
+<tr><th>Continuation</th><td>About 81%</td></tr>
+<tr><th>Jitan</th><td>50 spins (after a 3R normal jackpot)</td></tr>
+<tr><th>Entry rate</th><td>About 60% (pull-backs included)</td></tr>
+<tr><th>Rounds</th><td>10R / 3R (10 counts per round)</td></tr>
+<tr><th>Balls out</th><td>10R about 1,500 / 3R about 450</td></tr>
+<tr><th>Payout</th><td>Heso 3 / den-chu 3 / attacker 15 / side pockets 2</td></tr>
+<tr><th>Spins per 250 balls</th><td>About 53 (estimate, with stop-shooting)</td></tr>
+<tr><th>Payback</th><td>About 180% (estimate)</td></tr>
+</tbody>
+</table>
+<p class="note">* The pull-back rate in 50 spins of jitan is about 17%.</p>
+
+<h2 id="split">Jackpot split</h2>
+<table class="keep">
+<thead><tr><th>Pocket</th><th>10R (ST)</th><th>3R (ST)</th><th>3R normal (50 spins of jitan)</th></tr></thead>
+<tbody>
+<tr><th>Heso</th><td class="n">5%</td><td class="n">47%</td><td class="n">48%</td></tr>
+<tr><th>Den-chu</th><td class="n">95%</td><td class="n">5%</td><td class="n">None</td></tr>
+</tbody>
+</table>
+<p class="note">* Heso: 777 is 10R, other odd numbers are 3R ST, even numbers are 3R normal. Den-chu: 333 and 777 are 10R. Any other number gets one more squeeze (<span lang="ja">もうひとしぼり</span>) at the end of 3R, and about 90% of those go up to 10R.</p>
+
+<h2 id="fu">Futo and densapo</h2>
+<table class="keep">
+<thead><tr><th></th><th>Normal</th><th>RUSH / jitan</th></tr></thead>
+<tbody>
+<tr><th>Futo hit</th><td>1/16</td><td>9/10</td></tr>
+<tr><th>Futo spin</th><td>12 s</td><td>1.2 s</td></tr>
+<tr><th>Den-chu opens</th><td>0.15 s x1</td><td>1.6 s x2</td></tr>
+</tbody>
+</table>
+
+<h2 id="shoot">How to shoot</h2>
+<p>Strength is automatic. It switches to right-shooting by itself during jackpots, the RUSH and jitan.</p>
+
+<h2 id="mode">Modes (100% Juice RUSH and jitan)</h2>
+<ul>
+<li>Hit within the 64 RUSH spins and you get another RUSH. Miss them all and it's back to normal</li>
+<li>About 38% of RUSH jackpots go straight from reach to <span lang="ja">しぼれ!</span> (Squeeze!). The last 4 spins all do</li>
+<li>A den-chu jackpot during jitan takes you into the RUSH</li>
+</ul>
+<div class="koma">
+<figure><img src="../img/yz-rush-in.png" width="480" height="240" alt="The words 果汁100%RUSH over a wave of juice" loading="lazy"><figcaption>Entering the RUSH</figcaption></figure>
+<figure><img src="../img/yz-rush.png" width="480" height="240" alt="A citrus-slice sun sinking into a sea of juice, with the numbers in front" loading="lazy"><figcaption>In the RUSH (ends at sunset)</figcaption></figure>
+<figure><img src="../img/yz-bonus.png" width="480" height="240" alt="The words 1500mLボーナス over a citrus slice" loading="lazy"><figcaption>10R jackpot</figcaption></figure>
+<figure><img src="../img/yz-total.png" width="480" height="240" alt="The total and the streak count over a sea at dusk" loading="lazy"><figcaption>Total at the end (1 ball = 1 mL)</figcaption></figure>
+</div>
+
+<h3 id="yaku">Board and gimmicks</h3>
+<div class="figs">
+<figure><img src="../img/yz-board.jpg" width="640" height="533" alt="The YuzuMikan board: the dot display in the middle of a night orchard, with the heso and the crate-shaped den-chu and attacker below it" loading="lazy"><figcaption>Board</figcaption></figure>
+</div>
+<div class="koma">
+<figure><img src="../img/yz-drop.jpg" width="640" height="400" alt="A slice of yuzu that has dropped in front of the dot display" loading="lazy"><figcaption>The yuzu drops</figcaption></figure>
+<figure><img src="../img/yz-pat.jpg" width="640" height="400" alt="The orange patlamp glowing at the upper right of the screen" loading="lazy"><figcaption>Patlamp</figcaption></figure>
+</div>
+
+<h2 id="rel">Reliability tables</h2>
+<p class="note">* How often each effect ends in a jackpot in normal mode. Red is 50% and up, or guaranteed.</p>
+<p>Even on a miss, a red hold always gets to a reach, and a gold hold to a super reach.</p>
+<div class="rel-pair">
+<div>
+<h3>Hold color</h3>
+<table class="rel">
+<thead><tr><th>Color</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>Blue</td><td class="n">0.6%</td></tr>
+<tr><td>Green</td><td class="n">2.1%</td></tr>
+<tr><td>Red</td><td class="n">23.3%</td></tr>
+<tr><td>Gold</td><td class="n hot">55.8%</td></tr>
+<tr><td>Lemon yellow</td><td class="n sure">Guaranteed</td></tr>
+</tbody>
+</table>
+</div>
+<div>
+<h3>Reach</h3>
+<table class="rel">
+<thead><tr><th>Effect</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>Normal reach</td><td class="n">0.8%</td></tr>
+<tr><td>Super reach</td><td class="n">14.9%</td></tr>
+<tr><td>Full rotation</td><td class="n sure">Guaranteed</td></tr>
+<tr><td><span lang="ja">しぼれ!</span> (Squeeze!, PUSH)</td><td class="n">45.0%</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="rel-pair">
+<div>
+<h3>Rolling Fruit</h3>
+<table class="rel">
+<thead><tr><th>Fruit</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>Any number</td><td class="n">0.5%</td></tr>
+<tr><td>2</td><td class="n">0.1%</td></tr>
+<tr><td>3</td><td class="n">0.2%</td></tr>
+<tr><td>4</td><td class="n">0.6%</td></tr>
+<tr><td>5</td><td class="n">10.1%</td></tr>
+<tr><td>6</td><td class="n">31.9%</td></tr>
+</tbody>
+</table>
+</div>
+<div>
+<h3>Crate</h3>
+<table class="rel">
+<thead><tr><th>Fruit</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>Any number</td><td class="n">15.2%</td></tr>
+<tr><td>4</td><td class="n">3.5%</td></tr>
+<tr><td>5</td><td class="n">7.6%</td></tr>
+<tr><td>6</td><td class="n">14.9%</td></tr>
+<tr><td>7</td><td class="n">42.7%</td></tr>
+<tr><td>8</td><td class="n hot">75.8%</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="rel-pair">
+<div>
+<h3>Squeeze (step-up notice)</h3>
+<table class="rel">
+<thead><tr><th>Effect</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>Up to step 1</td><td class="n">1.2%</td></tr>
+<tr><td>Up to step 2</td><td class="n">2.8%</td></tr>
+<tr><td>Up to step 3</td><td class="n">11.2%</td></tr>
+<tr><td>Up to step 4</td><td class="n">41.6%</td></tr>
+</tbody>
+</table>
+</div>
+<div>
+<h3>Gijiren (pseudo re-spin)</h3>
+<table class="rel">
+<thead><tr><th>Effect</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>×2</td><td class="n">1.9%</td></tr>
+<tr><td>×3</td><td class="n">16.4%</td></tr>
+<tr><td>×4</td><td class="n hot">69.6%</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="rel-pair">
+<div>
+<h3>Spin start</h3>
+<table class="rel">
+<thead><tr><th>Effect</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>Pause</td><td class="n">0.7%</td></tr>
+<tr><td>Reverse spin</td><td class="n">1.4%</td></tr>
+<tr><td>Shake</td><td class="n">8.0%</td></tr>
+<tr><td>One reel at a time</td><td class="n">11.1%</td></tr>
+<tr><td>Flash</td><td class="n">26.1%</td></tr>
+<tr><td>Drop</td><td class="n">0.6%</td></tr>
+<tr><td>Suck-in</td><td class="n">0.7%</td></tr>
+<tr><td>From the right</td><td class="n">3.6%</td></tr>
+<tr><td>Mikan pushes</td><td class="n">21.6%</td></tr>
+</tbody>
+</table>
+</div>
+<div>
+<h3>Reel style</h3>
+<table class="rel">
+<thead><tr><th>Effect</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>Upside down</td><td class="n">0.5%</td></tr>
+<tr><td>Page flip</td><td class="n">2.1%</td></tr>
+<tr><td>Drum</td><td class="n">3.7%</td></tr>
+<tr><td>Shuffle</td><td class="n">6.0%</td></tr>
+<tr><td>Tumble</td><td class="n">0.2%</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="rel-pair">
+<div>
+<h3>Omens (fruit along the top)</h3>
+<table class="rel">
+<thead><tr><th>Effect</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>3 mikan</td><td class="n">0.3%</td></tr>
+<tr><td>6 mikan</td><td class="n">0.8%</td></tr>
+<tr><td>7 yuzu and mikan</td><td class="n">29.1%</td></tr>
+</tbody>
+</table>
+</div>
+<div>
+<h3>Notices during a reach</h3>
+<table class="rel">
+<thead><tr><th>Effect</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>Rolling Fruit</td><td class="n">3.1%</td></tr>
+<tr><td>Crate</td><td class="n">11.3%</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="rel-pair">
+<div>
+<h3>Super reach, second half</h3>
+<table class="rel">
+<thead><tr><th>Effect</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>Frame by frame</td><td class="n">8.4%</td></tr>
+<tr><td>Countdown</td><td class="n">10.1%</td></tr>
+<tr><td>Peeling</td><td class="n">26.7%</td></tr>
+<tr><td>Sorting Lane</td><td class="n hot">51.3%</td></tr>
+</tbody>
+</table>
+</div>
+<div>
+<h3>Gimmick</h3>
+<table class="rel">
+<thead><tr><th>Effect</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>Yuzu drops</td><td class="n hot">70.1%</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="rel-pair">
+<div>
+<h3>Normal reach style</h3>
+<table class="rel">
+<thead><tr><th>Effect</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>Standard</td><td class="n">0.6%</td></tr>
+<tr><td>Swinging Branch</td><td class="n">1.3%</td></tr>
+</tbody>
+</table>
+</div>
+<div>
+<h3>How the reach ends</h3>
+<table class="rel">
+<thead><tr><th>Effect</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>Dead stop</td><td class="n">2.2%</td></tr>
+<tr><td>Slide</td><td class="n">7.1%</td></tr>
+<tr><td>Step back</td><td class="n">8.4%</td></tr>
+<tr><td>Wobble</td><td class="n">3.3%</td></tr>
+<tr><td>Last-instant stop</td><td class="n">12.0%</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="rel-pair">
+<div>
+<h3>Chance pattern</h3>
+<table class="rel">
+<thead><tr><th>Effect</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>311 (a later hold is a hit)</td><td class="n hot">60.2%</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="rel-pair">
+<div>
+<h3>Hold color in the RUSH</h3>
+<table class="rel">
+<thead><tr><th>Color</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>Blue</td><td class="n">1.8%</td></tr>
+<tr><td>Green</td><td class="n">6.4%</td></tr>
+<tr><td>Red</td><td class="n">30.7%</td></tr>
+<tr><td>Gold</td><td class="n hot">53.8%</td></tr>
+<tr><td>Lemon yellow</td><td class="n sure">Guaranteed</td></tr>
+</tbody>
+</table>
+</div>
+<div>
+<h3>In the RUSH (except the last 4 spins)</h3>
+<table class="rel">
+<thead><tr><th>Effect</th><th>Reliability</th></tr></thead>
+<tbody>
+<tr><td>Jumping Fruit</td><td class="n">4.0%</td></tr>
+<tr><td>Big Wave (reach or better)</td><td class="n">35.0%</td></tr>
+<tr><td>Gijiren ×2</td><td class="n">25.5%</td></tr>
+<tr><td>Gijiren ×3</td><td class="n hot">60.8%</td></tr>
+<tr><td>Gijiren ×4</td><td class="n hot">87.5%</td></tr>
+<tr><td>Normal reach</td><td class="n">5.2%</td></tr>
+<tr><td>Super reach</td><td class="n">29.8%</td></tr>
+<tr><td><span lang="ja">しぼれ!</span> (Squeeze!, PUSH)</td><td class="n">34.7%</td></tr>
+<tr><td>Yuzu drops</td><td class="n hot">84.5%</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<h3>Guaranteed effects</h3>
+<p>Sakibare lemon, 100% juice, blackout, patlamp at spin start, revival, freeze, all lights out</p>
+
+<h2 id="guide">Effects guide</h2>
+<h3 id="lemon">Sakibare lemon</h3>
+<p>In about 60% of jackpots, a lemon hides among the fruit or falling leaves. Spot it, and this spin or one of your holds is a jackpot. There may be a faint sound.</p>
+<div class="figs">
+<figure><img src="../img/yz-fruits.png" width="480" height="240" alt="Dot art of a mikan, a yuzu and a lemon, from the left" loading="lazy"><figcaption>Mikan, yuzu and lemon (pointed at both ends)</figcaption></figure>
+</div>
+<div class="koma">
+<figure><img src="../img/yz-lemon-walk.png" width="480" height="240" alt="A row of mikan passing above the numbers, with one lemon in it" loading="lazy"><figcaption>Fruit along the top</figcaption></figure>
+<figure><img src="../img/yz-lemon-crate.png" width="480" height="240" alt="Fruit spilling out of a crate, with one lemon in it" loading="lazy"><figcaption>Crate</figcaption></figure>
+<figure><img src="../img/yz-lemon-step.png" width="480" height="240" alt="Fruit stacked next to the cup, one of them a lemon" loading="lazy"><figcaption>Squeeze</figcaption></figure>
+<figure><img src="../img/yz-lemon-leaf.png" width="480" height="240" alt="Leaves and one small lemon falling between the reach numbers" loading="lazy"><figcaption>Falling leaves</figcaption></figure>
+</div>
+<h3>Notices</h3>
+<p>Crate is a hotter notice than Rolling Fruit. The more fruit, the better.</p>
+<div class="koma">
+<figure><img src="../img/yz-koro-2.png" width="480" height="240" alt="One mikan and one yuzu rolling below the numbers" loading="lazy"><figcaption>Rolling Fruit (2)</figcaption></figure>
+<figure><img src="../img/yz-koro-6.png" width="480" height="240" alt="A row of big mikan and yuzu rolling below the numbers" loading="lazy"><figcaption>Rolling Fruit (6)</figcaption></figure>
+<figure><img src="../img/yz-rush-jump.png" width="480" height="240" alt="Mikan and yuzu jumping out of a sea of juice around the numbers" loading="lazy"><figcaption>Jumping Fruit (RUSH)</figcaption></figure>
+<figure><img src="../img/yz-rush-wave.png" width="480" height="240" alt="Mikan, yuzu and one lemon floating on a wave of juice that fills the screen" loading="lazy"><figcaption>Big Wave (RUSH)</figcaption></figure>
+</div>
+<h3>Super reach</h3>
+<ul>
+<li>The number on the juice cup is the real reliability</li>
+<li>Peeling: piece 4 decides it</li>
+<li>Sorting Lane: match the upper-left number to win</li>
+<li>If the yuzu drops, it's gekiatsu</li>
+</ul>
+<div class="koma">
+<figure><img src="../img/yz-juice-70.png" width="480" height="240" alt="A cup of juice and 70%" loading="lazy"><figcaption>70% juice</figcaption></figure>
+<figure><img src="../img/yz-juice-100.png" width="480" height="240" alt="A lemon floating in the cup and 100%" loading="lazy"><figcaption>100% juice</figcaption></figure>
+<figure><img src="../img/yz-peel.png" width="480" height="240" alt="A half-peeled mikan between two numbers" loading="lazy"><figcaption>Peeling</figcaption></figure>
+<figure><img src="../img/yz-peel-win.png" width="480" height="240" alt="All the peel gone and three of the same number in a row" loading="lazy"><figcaption>Peeled to a jackpot</figcaption></figure>
+<figure><img src="../img/yz-lane.png" width="480" height="240" alt="Two small 7s at the upper left and the shadow of a crate behind the curtain on the right" loading="lazy"><figcaption>Sorting Lane</figcaption></figure>
+<figure><img src="../img/yz-lane-win.png" width="480" height="240" alt="The curtain raised, with a 7 inside the crate" loading="lazy"><figcaption>The numbers match</figcaption></figure>
+<figure><img src="../img/yz-push.png" width="480" height="240" alt="The word しぼれ! and a yuzu between two arrows" loading="lazy"><figcaption><span lang="ja">しぼれ!</span> (Squeeze!). Press the PUSH button</figcaption></figure>
+<figure><img src="../img/yz-push-win.png" width="480" height="240" alt="Juice bursting out of a citrus slice" loading="lazy"><figcaption>Squeezed into a jackpot</figcaption></figure>
+<figure><img src="../img/yz-branch.png" width="480" height="240" alt="The middle number hanging from a branch" loading="lazy"><figcaption>Swinging Branch (if the number drops into place, it's a jackpot)</figcaption></figure>
+</div>
+<h3>Patlamp</h3>
+<p>If it spins, it's a jackpot. At spin start, the lemon on top of the machine pops out too.</p>
+
+<h2 id="hidden">Premiums, hidden features and trivia</h2>
+<details class="spoiler">
+<summary>* Spoilers. Click to open</summary>
+<h3>Premiums (guaranteed jackpot)</h3>
+<table class="keep">
+<thead><tr><th>Effect</th><th>What happens</th></tr></thead>
+<tbody>
+<tr><th>Blackout</th><td>A long blackout at spin start</td></tr>
+<tr><th>Freeze</th><td>Everything stops at spin start</td></tr>
+<tr><th>All lights out</th><td>The cabinet lights go out too</td></tr>
+<tr><th>Full rotation</th><td>Lines up 333 or 777</td></tr>
+<tr><th>Revival</th><td>Misses first, then hits</td></tr>
+</tbody>
+</table>
+<div class="figs">
+<figure><img src="../img/yz-freeze.png" width="480" height="240" alt="The outline of a lemon in yellow on a black screen" loading="lazy"><figcaption>Outline of a lemon</figcaption></figure>
+</div>
+<h3>Hidden features</h3>
+<ul>
+<li>Upgrade: at the end of an even-number jackpot, the juice in the cup can sway. If it fills to 100%, you go into the RUSH (about 42%)</li>
+<li>Hold sakiyomi (look-ahead): a waiting hold can change to a hotter color</li>
+<li>Chance Zone: means a super reach or a jackpot</li>
+</ul>
+<h3>Trivia</h3>
+<ul>
+<li>Chance pattern 311: when 311 flashes gold, a later hold is a jackpot 60.2% of the time</li>
+<li>The background's time of day doesn't affect your odds</li>
+</ul>
+</details>
+
+<h2 id="data">Data counter</h2>
+<figure class="ref"><img src="../img/yz-crown.jpg" width="960" height="720" alt="The data counter and name plate on top of the machine, with a lemon popping out of the crate on the right" loading="lazy"><figcaption>Data counter and a lemon popping out</figcaption></figure>
+<p>"Last time" (<span lang="ja">前回</span>) is how many spins the previous jackpot took.</p>
+</main>
+<nav class="menu" aria-label="Menu">
+<h2>Menu</h2>
+<ul>
+<li><a href="index.html">Top page</a></li>
+<li><a href="faq.html">FAQ</a></li>
+</ul>
+<h2>Machines</h2>
+<ul>
+<li><a href="star-parade.html">STAR PARADE</a></li>
+<li><a href="rabbit-hole.html">RABBIT HOLE</a></li>
+<li><a href="crystal.html">CRYSTAL</a></li>
+<li><a href="yuzumikan.html">YuzuMikan</a> (new)</li>
+<li><a href="compare.html">Machine comparison</a></li>
+</ul>
+<h2>Parlor</h2>
+<ul>
+<li><a href="hall.html">How the parlor works</a></li>
+<li><a href="hall.html#take">Taking a machine</a></li>
+<li><a href="hall.html#money">Making money</a></li>
+<li><a href="hall.html#occult">Occult</a></li>
+<li><a href="hall.html#rank">Member ranks</a></li>
+<li><a href="gift.html">Member freebies</a></li>
+<li><a href="hall.html#bath">Public bath</a></li>
+</ul>
+<h2>Recent updates</h2>
+<p class="date">2026-12-28</p>
+<ul>
+<li><a href="yuzumikan.html">YuzuMikan</a></li>
+<li><a href="compare.html">Machine comparison</a></li>
+<li><a href="hall.html">How the parlor works</a></li>
+<li><a href="index.html">Top page</a></li>
+<li><a href="crystal.html">CRYSTAL</a></li>
+<li><a href="star-parade.html">STAR PARADE</a></li>
+<li><a href="rabbit-hole.html">RABBIT HOLE</a></li>
+<li><a href="faq.html">FAQ</a></li>
+</ul>
+<h2>Board</h2>
+<ul>
+<li><span class="off">Tips and info</span></li>
+<li><span class="off">Chat</span></li>
+</ul>
+</nav>
+</div>
+<footer class="foot"><p>© Mimicria — Mitori</p></footer>
+</div>
+</body>
+</html>

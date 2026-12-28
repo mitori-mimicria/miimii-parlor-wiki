@@ -103,6 +103,8 @@ img { max-width: 100%; height: auto; }
 .menu li { margin: 1px 0; }
 .menu .date { margin: 2px 0 0; font-size: 12px; color: var(--soft); }
 .menu .off { color: var(--off); text-decoration: underline dotted; }
+/* スクロールについてくる（12-27・下の 760px の切り替えより広い時だけ）。窓より長い時はメニューの中でスクロール */
+@media (min-width: 761px) { .menu { position: sticky; top: 8px; max-height: calc(100vh - 16px); overflow-y: auto; } }
 
 /* 本文 */
 .lastmod { margin: 0; font-size: 12px; color: var(--soft); text-align: right; }
@@ -142,6 +144,13 @@ td.n { text-align: right; white-space: nowrap; }
 .spec th { width: 7em; }
 .spec .big { font-size: 18px; font-weight: bold; color: var(--red); }
 .rel { min-width: 15em; }
+/* 機種性能比較（12-27）。スマホでも横に送らずに 3 機種が並ぶ */
+.cmp { width: 100%; max-width: 860px; table-layout: fixed; }
+.cmp th:first-child { width: 25%; }
+.cmp tbody th { word-break: keep-all; }
+.cmp thead th, .cmp td { text-align: center; }
+.cmp img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+@media (max-width: 760px) { .cmp { font-size: 12.5px; } .cmp th, .cmp td { padding: 3px 4px; } }
 .rel-pair { display: flex; flex-wrap: wrap; gap: 0 24px; align-items: flex-start; }
 .rel-pair > div { min-width: 0; }
 
@@ -197,3 +206,41 @@ html[lang="en"] body { font-family: Verdana, Tahoma, Arial, "MS PGothic", sans-s
 html[lang="ko"] body { font-family: Gulim, Dotum, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; }
 html[lang="zh-Hans"] body { font-family: SimSun, "Microsoft YaHei", "PingFang SC", sans-serif; }
 html[lang="zh-Hant"] body { font-family: PMingLiU, "Microsoft JhengHei", "PingFang TC", sans-serif; }
+
+/* 会員のおまけのダウンロード（12-27） */
+.gift { max-width: 520px; margin: 8px 0 10px; padding: 8px 12px 6px; border: 1px solid var(--line-soft); background: var(--box-bg); }
+.gift label { display: block; margin: 0 0 3px; font-weight: bold; }
+.gift input, .gift button { font: inherit; font-size: 16px; padding: 3px 8px; }
+.gift input { width: 13em; max-width: 100%; }
+.gift p { min-height: 1.6em; margin: 5px 0 0; font-size: 13px; }
+.gift .bad { color: var(--red); }
+/* トップのおまけのバナー（12-27） */
+.gift-top { display: block; max-width: 728px; margin: 8px 0 0; }
+.gift-top img { display: block; width: 100%; height: auto; }
+.gift-top:hover img { filter: brightness(1.08); }
+
+/* YuzuMikan のページの表: 見出しの語を途中で折らない（折ってよい所は <wbr>） */
+.keep th { overflow-wrap: break-word; word-break: keep-all; }
+/* 機種性能比較: 4 機種の時 */
+.cmp4 th:first-child { width: 21%; }
+@media (max-width: 760px) { .cmp4 { font-size: 11px; } .cmp4 th, .cmp4 td { padding: 3px 2px; } .cmp4 th:first-child { width: 22%; } }
+
+/* 表の語を途中で折らない（見出しのますは、どの言語も） */
+th, td { overflow-wrap: break-word; }
+th { word-break: keep-all; }
+/* 2 つの棚を 1 枚に並べた絵 */
+.figs figure.mid { width: 420px; }
+/* スマホでは、並べた絵と信頼度の表を 2 列に（縦に長くしない）。トップの表は横に送らず、幅に収める */
+@media (max-width: 760px) {
+  .scroll table { min-width: 0; }
+  .scroll th, .scroll td { padding: 3px 5px; }
+  .scroll:lang(en) table { font-size: 12.5px; }
+  .scroll:lang(en) th, .scroll:lang(en) td { padding: 3px 4px; }
+  .figs { gap: 4px 10px; }
+  .figs figure { width: calc(50% - 5px); margin: 2px 0 4px; }
+  .figs figure.mid, .figs figure:only-child { width: 100%; max-width: 420px; }
+  .rel-pair { gap: 0 10px; }
+  .rel-pair > div { width: calc(50% - 5px); }
+  .rel-pair .rel { width: 100%; min-width: 0; font-size: 12.5px; }
+  .rel-pair .rel th, .rel-pair .rel td { padding: 2px 4px; }
+}
