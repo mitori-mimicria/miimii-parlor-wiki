@@ -39,7 +39,7 @@
 </div>
 <div class="body">
 <main class="main">
-<p class="lastmod">최종 갱신: 2026-12-28 (월)</p>
+<p class="lastmod">최종 갱신: 2026-12-30 (수)</p>
 <h1>가게 이용법</h1>
 <div class="contents">
 <p>목차</p>
@@ -79,7 +79,7 @@
 
 <h3 id="leave">자리를 비웠을 때</h3>
 <ul>
-<li>2.2m 떨어지거나 의자에서 내리면 치기가 멈춘다</li>
+<li>5m 떨어지거나 의자에서 내리면 치기가 멈춘다</li>
 <li>구슬, 보류, RUSH 등이 남아 있는 동안은 기계가 유지된다. 없어지고 5분이 지나면 빈 기계</li>
 <li>다른 기계를 잡거나 계수하면 빈 기계가 된다</li>
 </ul>
@@ -128,8 +128,8 @@
 
 <h2 id="prize">계수와 경품</h2>
 <ol>
-<li>계수기의 <span lang="ja">計数</span>(계수)를 눌러 기계의 구슬을 저축 구슬에 넣는다</li>
-<li>경품 카운터의 조작판에서 저축 구슬을 경품으로 바꾼다</li>
+<li>치기를 멈추면 달러상자가 나온다. 계수기에 올려놓으면 구슬이 저축 구슬로 들어간다. <span lang="ja">計数</span>(계수)를 눌러도 된다</li>
+<li>영수증을 경품 카운터의 검은 접시에 놓으면 저축 구슬이 전부 경품이 된다. 개수를 고르려면 조작판</li>
 <li>가게 밖의 <a href="#booth">골동품상</a>에서 경품을 Mi로 바꾼다</li>
 </ol>
 <table>
@@ -244,7 +244,7 @@
 <tbody>
 <tr><th>담배, 치즈, 주스</th><td>쓰고 있는 동안</td></tr>
 <tr><th>쓰레기 줍기, 선물, 커피 판매원</th><td>2분 (이어서 하면 10분까지)</td></tr>
-<tr><th><a href="#bath">목욕탕</a></th><td>100분. 커피 우유로 +40분</td></tr>
+<tr><th><a href="#bath">목욕탕</a></th><td>100분 (유자탕의 날은 150분)</td></tr>
 </tbody>
 </table>
 <p class="note">※ 시간은 <a href="#rank">회원 랭크</a>에 따라 늘어난다.</p>
@@ -258,6 +258,7 @@
 <tr><th>갓 빌림</th><td>구슬을 빌리고 1분 30초</td><td class="n">×1.05</td></tr>
 <tr><th>캔</th><td>내용물이 있는 캔을 기계에 놓아 둔 동안</td><td class="n">×1.08</td></tr>
 <tr><th>나눠 줌</th><td>나눈 구슬을 상대가 받고 5분</td><td class="n">×1.15</td></tr>
+<tr><th>우유</th><td><a href="#bath">목욕탕</a>의 우유를 마시고 40분</td><td class="n">×1.05</td></tr>
 </tbody>
 </table>
 <p class="note">※ 가게의 인원이 많을수록 구슬이 헤소에 들어가기 쉽다 (최대 +15%).</p>
@@ -267,20 +268,32 @@
 <table>
 <tbody>
 <tr><th>입욕료</th><td>400Mi</td></tr>
-<tr><th><span lang="ja">湯上がり</span>(목욕 후)</th><td>탕의 물에 닿으면 배출 업 100분</td></tr>
-<tr><th>커피 우유</th><td>탈의실에서 120Mi. 배출 업 40분</td></tr>
+<tr><th><span lang="ja">湯上がり</span>(목욕 후)</th><td>탕의 물에 닿으면 <a href="#buff">배출 업</a> 100분</td></tr>
+<tr><th>우유</th><td>탈의실에서 120Mi. 마시면 40분 동안 통상 시의 당첨 확률 ×1.05 (<a href="#occult">오컬트</a>). 흰 우유, 커피 우유, 과일 우유 중 하나가 나온다</td></tr>
+<tr><th>유자탕의 날</th><td>매주 일요일과 12/19~12/25. 목욕 후 효과가 150분이 된다</td></tr>
 </tbody>
 </table>
 <ul>
 <li>밖에 20초 나가 있으면 입욕료를 다시 낸다</li>
 <li>미러는 조작판에서 켠다. High는 전부, Low는 사람만 비춘다</li>
-<li>탕에 앉으려면 <a href="#setting">입구의 판</a>에서 <span lang="ja">椅子に座る</span>(의자에 앉기)를 <span lang="ja">入</span>(켜기)로</li>
+<li>누워서 하는 탕, 긴 의자, 안마 의자를 쓰려면 <a href="#setting">입구의 판</a>에서 <span lang="ja">椅子に座る</span>(의자에 앉기)를 <span lang="ja">入</span>(켜기)로</li>
 </ul>
+<h3 id="bath-play">목욕탕에서 놀기</h3>
+<table>
+<tbody>
+<tr><th>과일 경주</th><td>탕 안쪽의 표(유자, 귤, 레몬)를 누르면 시작된다. 10초 동안은 다시 고를 수 있다. 맞히면 우유 1병이 무료 (한 번 입욕에 1병까지)</td></tr>
+<tr><th>수도꼭지</th><td>뜨거운 물과 찬물을 틀면 물 온도가 39~44℃로 바뀐다. 2분 뒤 42℃로 돌아간다</td></tr>
+<tr><th>김 서린 유리</th><td>욕실 쪽 유리에 손가락으로 그림을 그릴 수 있다. 3분이면 사라진다</td></tr>
+<tr><th>체중계</th><td>올라가면 아바타의 폴리곤 수가 나온다. 스마트폰과 Quest는 PC 플레이어가 근처에 없으면 잴 수 없다</td></tr>
+<tr><th>TV</th><td>가게의 기계가 나온다</td></tr>
+<tr><th>뒷마당</th><td>입구 오른쪽의 나무문으로 들어간다</td></tr>
+</tbody>
+</table>
 <div class="figs">
-<figure><img src="../img/bath-front.jpg" width="800" height="450" alt="‘ゆ’ 글자 노렌이 걸린 목욕탕 입구. 둥근 지붕과 굴뚝" loading="lazy"><figcaption>입구</figcaption></figure>
-<figure><img src="../img/bath-bandai.jpg" width="800" height="450" alt="요금판(입욕료 400Mi, 커피 우유 120Mi)과 반다이" loading="lazy"><figcaption>반다이</figcaption></figure>
-<figure><img src="../img/bath-dress.jpg" width="800" height="450" alt="긴 의자, 안마 의자, 체중계, 우유 냉장 진열장, 선풍기가 있는 탈의실" loading="lazy"><figcaption>탈의실</figcaption></figure>
-<figure><img src="../img/bath-bath.jpg" width="800" height="450" alt="파도와 물떼새 타일 그림 아래의 탕과 누워서 하는 탕" loading="lazy"><figcaption>욕실 (왼쪽이 탕, 오른쪽이 누워서 하는 탕)</figcaption></figure>
+<figure><img src="../img/bath-front.jpg" width="800" height="450" alt="기와지붕 목욕탕의 입구. 노렌에 ‘ゆ’ 글자" loading="lazy"><figcaption>입구</figcaption></figure>
+<figure><img src="../img/bath-bandai.jpg" width="800" height="450" alt="반다이와 요금표" loading="lazy"><figcaption>반다이</figcaption></figure>
+<figure><img src="../img/bath-dress.jpg" width="800" height="450" alt="긴 의자, 체중계, 선풍기, 우유 냉장 진열장이 있는 탈의실" loading="lazy"><figcaption>탈의실</figcaption></figure>
+<figure><img src="../img/bath-bath.jpg" width="800" height="450" alt="과일이 떠 있는 탕. 안쪽 벽에 수도꼭지와 온도계, 경주 표" loading="lazy"><figcaption>욕실</figcaption></figure>
 </div>
 
 <h2 id="rank">회원 랭크</h2>
@@ -351,15 +364,18 @@
 <li><a href="hall.html#bath">목욕탕</a></li>
 </ul>
 <h2>최근 갱신</h2>
+<p class="date">2026-12-30</p>
+<ul>
+<li><a href="hall.html">가게 이용법</a></li>
+<li><a href="yuzumikan.html">YuzuMikan</a></li>
+<li><a href="rabbit-hole.html">RABBIT HOLE</a></li>
+<li><a href="compare.html">기종 성능 비교</a></li>
+<li><a href="index.html">대문</a></li>
+</ul>
 <p class="date">2026-12-28</p>
 <ul>
-<li><a href="yuzumikan.html">YuzuMikan</a></li>
-<li><a href="compare.html">기종 성능 비교</a></li>
-<li><a href="hall.html">가게 이용법</a></li>
-<li><a href="index.html">대문</a></li>
 <li><a href="crystal.html">CRYSTAL</a></li>
 <li><a href="star-parade.html">STAR PARADE</a></li>
-<li><a href="rabbit-hole.html">RABBIT HOLE</a></li>
 <li><a href="faq.html">자주 묻는 질문</a></li>
 </ul>
 <h2>게시판</h2>

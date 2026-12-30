@@ -39,7 +39,7 @@
 </div>
 <div class="body">
 <main class="main">
-<p class="lastmod">最終更新：2026-12-28（月）</p>
+<p class="lastmod">最終更新：2026-12-30（水）</p>
 <h1>店の遊び方</h1>
 <div class="contents">
 <p>目次</p>
@@ -79,7 +79,7 @@
 
 <h3 id="leave">席を離れた時</h3>
 <ul>
-<li>2.2m離れるか椅子から降りると、打つのが止まる</li>
+<li>5m離れるか椅子から降りると、打つのが止まる</li>
 <li>玉・保留・RUSHなどが残っている間は、台をキープ。なくなって5分で空き台</li>
 <li>別の台を取るか計数すると、空き台になる</li>
 </ul>
@@ -128,8 +128,8 @@
 
 <h2 id="prize">計数・景品</h2>
 <ol>
-<li>計数機の「計数」で、台の玉を貯玉に入れる</li>
-<li>景品カウンターの操作盤で、貯玉を景品に換える</li>
+<li>打つのをやめるとドル箱が出てくる。計数機に置くと、台の玉が貯玉に入る。「計数」を押してもいい</li>
+<li>レシートを景品カウンターの黒い皿に置くと、貯玉が全部景品になる。数を選ぶなら操作盤</li>
 <li>店の外の<a href="#booth">古物商</a>で、景品をMiに換える</li>
 </ol>
 <table>
@@ -244,7 +244,7 @@
 <tbody>
 <tr><th>タバコ・チーズ・ジュース</th><td>使っている間</td></tr>
 <tr><th>ごみ拾い・差し入れ・コーヒーの売り子</th><td>2分（続けると10分まで）</td></tr>
-<tr><th><a href="#bath">銭湯</a></th><td>100分。コーヒー牛乳で+40分</td></tr>
+<tr><th><a href="#bath">銭湯</a></th><td>100分（ゆず湯の日は150分）</td></tr>
 </tbody>
 </table>
 <p class="note">※時間は<a href="#rank">会員ランク</a>で延びる。</p>
@@ -258,6 +258,7 @@
 <tr><th>借りたて</th><td>玉を借りて1分30秒</td><td class="n">×1.05</td></tr>
 <tr><th>缶</th><td>中身のある缶を台に置いている間</td><td class="n">×1.08</td></tr>
 <tr><th>おすそわけ</th><td>分けた玉を受け取ってもらって5分</td><td class="n">×1.15</td></tr>
+<tr><th>牛乳</th><td><a href="#bath">銭湯</a>の牛乳を飲んで40分</td><td class="n">×1.05</td></tr>
 </tbody>
 </table>
 <p class="note">※店の人数が多いほど、玉がヘソに入りやすい（最大+15%）。</p>
@@ -267,20 +268,32 @@
 <table>
 <tbody>
 <tr><th>入浴料</th><td>400Mi</td></tr>
-<tr><th>湯上がり</th><td>お湯に触ると、出玉アップ100分</td></tr>
-<tr><th>コーヒー牛乳</th><td>脱衣所で120Mi。出玉アップ40分</td></tr>
+<tr><th>湯上がり</th><td>お湯に触ると、<a href="#buff">出玉アップ</a>100分</td></tr>
+<tr><th>牛乳</th><td>脱衣所で120Mi。飲むと40分、通常時の当たりやすさ×1.05（<a href="#occult">オカルト</a>）。ふつう・コーヒー・フルーツのどれかが出る</td></tr>
+<tr><th>ゆず湯の日</th><td>毎週日曜と12/19〜12/25。湯上がりが150分になる</td></tr>
 </tbody>
 </table>
 <ul>
 <li>外に20秒出ると、また入浴料がかかる</li>
 <li>ミラーは操作盤で出す。Highは全部、Lowは人だけ映る</li>
-<li>湯船に座るには、<a href="#setting">入口の板</a>で「椅子に座る」を「入」に</li>
+<li>寝湯・長いす・あんま椅子を使うには、<a href="#setting">入口の板</a>で「椅子に座る」を「入」に</li>
 </ul>
+<h3 id="bath-play">銭湯の遊び</h3>
+<table>
+<tbody>
+<tr><th>果物の競走</th><td>湯船の奥の札（ゆず・みかん・レモン）を押すと始まる。10秒のうちは選び直せる。当てると牛乳が1本無料（1回の入浴で1本まで）</td></tr>
+<tr><th>蛇口</th><td>湯と水をひねると、湯温が39〜44℃で変わる。2分で42℃に戻る</td></tr>
+<tr><th>くもりガラス</th><td>浴場との間のガラスに、指で絵がかける。3分で消える</td></tr>
+<tr><th>体重計</th><td>乗ると、アバターのポリゴン数が出る。スマホとQuestの人は、PCのプレイヤーが近くにいないと計れない</td></tr>
+<tr><th>テレビ</th><td>店の台が映る</td></tr>
+<tr><th>裏庭</th><td>入口の右の木戸から入れる</td></tr>
+</tbody>
+</table>
 <div class="figs">
-<figure><img src="img/bath-front.jpg" width="800" height="450" alt="のれんに「ゆ」の字の銭湯の入口。唐破風の屋根と煙突" loading="lazy"><figcaption>入口</figcaption></figure>
-<figure><img src="img/bath-bandai.jpg" width="800" height="450" alt="料金の札（入浴料400Mi・コーヒー牛乳120Mi）と番台" loading="lazy"><figcaption>番台</figcaption></figure>
-<figure><img src="img/bath-dress.jpg" width="800" height="450" alt="長いす・あんま椅子・体重計・牛乳の冷蔵ケース・扇風機のある脱衣所" loading="lazy"><figcaption>脱衣所</figcaption></figure>
-<figure><img src="img/bath-bath.jpg" width="800" height="450" alt="波と千鳥のタイル絵の下に湯船と寝湯" loading="lazy"><figcaption>浴場（左が湯船、右が寝湯）</figcaption></figure>
+<figure><img src="img/bath-front.jpg" width="800" height="450" alt="瓦屋根の銭湯の入口。のれんに「ゆ」の字" loading="lazy"><figcaption>入口</figcaption></figure>
+<figure><img src="img/bath-bandai.jpg" width="800" height="450" alt="番台と料金の札" loading="lazy"><figcaption>番台</figcaption></figure>
+<figure><img src="img/bath-dress.jpg" width="800" height="450" alt="長いす・体重計・扇風機・牛乳の冷蔵ケースのある脱衣所" loading="lazy"><figcaption>脱衣所</figcaption></figure>
+<figure><img src="img/bath-bath.jpg" width="800" height="450" alt="果物の浮いた湯船。奥の壁に蛇口と湯温計、競走の札" loading="lazy"><figcaption>浴場</figcaption></figure>
 </div>
 
 <h2 id="rank">会員ランク</h2>
@@ -351,15 +364,18 @@
 <li><a href="hall.html#bath">銭湯</a></li>
 </ul>
 <h2>最新の更新</h2>
+<p class="date">2026-12-30</p>
+<ul>
+<li><a href="hall.html">店の遊び方</a></li>
+<li><a href="yuzumikan.html">YuzuMikan</a></li>
+<li><a href="rabbit-hole.html">RABBIT HOLE</a></li>
+<li><a href="compare.html">機種性能比較</a></li>
+<li><a href="index.html">トップページ</a></li>
+</ul>
 <p class="date">2026-12-28</p>
 <ul>
-<li><a href="yuzumikan.html">YuzuMikan</a></li>
-<li><a href="compare.html">機種性能比較</a></li>
-<li><a href="hall.html">店の遊び方</a></li>
-<li><a href="index.html">トップページ</a></li>
 <li><a href="crystal.html">CRYSTAL</a></li>
 <li><a href="star-parade.html">STAR PARADE</a></li>
-<li><a href="rabbit-hole.html">RABBIT HOLE</a></li>
 <li><a href="faq.html">よくある質問</a></li>
 </ul>
 <h2>掲示板</h2>
