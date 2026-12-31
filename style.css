@@ -244,3 +244,14 @@ th { word-break: keep-all; }
   .rel-pair .rel { width: 100%; min-width: 0; font-size: 12.5px; }
   .rel-pair .rel th, .rel-pair .rel td { padding: 2px 4px; }
 }
+
+/* 出玉アップ・オカルトの続く時間（12-31）。スマホでも横に送らずに 5 ランクが並ぶ。src/parlor/wiki_buff_matrix.py */
+.ranks { width: 100%; max-width: 860px; }
+.ranks th:first-child { width: 32%; }
+.ranks small { display: block; font-size: 11.5px; font-weight: normal; color: var(--soft); }
+.ranks thead th:not(:first-child), .ranks td { text-align: center; vertical-align: middle; word-break: keep-all; }
+.ranks .r0 { border-top: 4px solid #b9bec8; } .ranks .r1 { border-top: 4px solid #296bf2; } .ranks .r2 { border-top: 4px solid #21a85c; } .ranks .r3 { border-top: 4px solid #e02938; } .ranks .r4 { border-top: 4px solid #e8b020; }
+@media (max-width: 760px) { .ranks { font-size: 12px; } .ranks th, .ranks td { padding: 3px; } .ranks th:first-child { width: 27%; } .ranks thead th { font-size: 10.5px; letter-spacing: -0.03em; } .ranks small { font-size: 10.5px; } }
+.ranks .cap td { padding-left: 1px; padding-right: 1px; }
+.bi { width: 20px; height: 20px; border-radius: 4px; vertical-align: -5px; margin-right: 5px; }
+@media (max-width: 760px) { .bi { width: 16px; height: 16px; vertical-align: -4px; margin-right: 3px; } }

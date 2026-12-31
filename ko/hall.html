@@ -39,7 +39,7 @@
 </div>
 <div class="body">
 <main class="main">
-<p class="lastmod">최종 갱신: 2026-12-30 (수)</p>
+<p class="lastmod">최종 갱신: 2026-12-31 (목)</p>
 <h1>가게 이용법</h1>
 <div class="contents">
 <p>목차</p>
@@ -181,16 +181,18 @@
 <figure><img src="../img/coffee.jpg" width="800" height="450" alt="커피 3잔이 놓인 둥근 쟁반. 3잔 남음 표시" loading="lazy"><figcaption>3. 왜건에서 커피를 담는다 (3잔까지)</figcaption></figure>
 <figure><img src="../img/coffee-thanks.jpg" width="800" height="450" alt="건넨 뒤의 카드. 감사합니다 +41개" loading="lazy"><figcaption>4. 카드를 눌러 건넨다</figcaption></figure>
 </div>
+<p>끝내면 배출 업이 10분 붙는다.</p>
 <h3 id="toilet">화장실 청소</h3>
 <ol>
 <li>문 옆의 청소용 솔을 든다 (하나뿐)</li>
 <li>바닥의 화장지 6곳을 쓸어 낸다. VR이 아니면 화장지를 보고 사용한다</li>
 </ol>
+<p>끝내면 배출 업이 10분 붙는다.</p>
 <p class="note">※ 치우고 30초 뒤에 다시 어질러진다.</p>
 <h3 id="litter">쓰레기 줍기</h3>
 <ul>
 <li>빈 캔과 꽁초를 휴게 코너의 쓰레기통 위에서 놓는다</li>
-<li>배출 업도 2분 붙는다. 이어서 버릴 때는 6초를 비운다</li>
+<li>배출 업도 3분 붙는다. 이어서 버릴 때는 6초를 비운다</li>
 </ul>
 <div class="koma">
 <figure><img src="../img/litter.jpg" width="800" height="450" alt="기계 주변 바닥에 떨어진 빈 캔" loading="lazy"><figcaption>바닥의 쓰레기 (빈 캔)</figcaption></figure>
@@ -223,10 +225,10 @@
 <thead><tr><th>회원 랭크</th><th>담배</th><th>주스</th><th>남는 시간</th></tr></thead>
 <tbody>
 <tr><th>화이트</th><td>MOONRISE, CORAL, 치즈</td><td>오렌지, 녹차</td><td class="n">없음</td></tr>
-<tr><th>블루</th><td>MINT LEAF</td><td>콜라</td><td class="n">30초</td></tr>
-<tr><th>그린</th><td>COMET</td><td>사이다</td><td class="n">60초</td></tr>
-<tr><th>레드</th><td>SCARLET</td><td>커피</td><td class="n">90초</td></tr>
-<tr><th>골드</th><td>AURUM</td><td>밀크티</td><td class="n">120초</td></tr>
+<tr><th>블루</th><td>MINT LEAF</td><td>콜라</td><td class="n">4~5분</td></tr>
+<tr><th>그린</th><td>COMET</td><td>사이다</td><td class="n">5~6분</td></tr>
+<tr><th>레드</th><td>SCARLET</td><td>커피</td><td class="n">7~8분</td></tr>
+<tr><th>골드</th><td>AURUM</td><td>밀크티</td><td class="n">9분</td></tr>
 </tbody>
 </table>
 <div class="figs">
@@ -235,34 +237,41 @@
 </div>
 
 <h3 id="smoke-gift">선물</h3>
-<p>다른 사람 기계의 컵홀더나 재떨이에 내놓으면 둘 다 배출 업 2분 (20초에 한 번).</p>
+<p>다른 사람 기계의 컵홀더나 재떨이에 내놓으면 둘 다 배출 업 3분 (20초에 한 번).</p>
 
 <h2 id="buff">배출 업과 오컬트</h2>
 <h3>배출 업</h3>
 <p>어태커 1카운트의 상구가 +1. 남은 시간은 대박 중일 때만 줄어든다.</p>
-<table>
+<table class="ranks">
+<thead><tr><th><img class="bi" src="../img/buff_payout.png" width="20" height="20" alt="">트리거</th><th class="r0">화이트</th><th class="r1">블루</th><th class="r2">그린</th><th class="r3">레드</th><th class="r4">골드</th></tr></thead>
 <tbody>
-<tr><th>담배, 치즈, 주스</th><td>쓰고 있는 동안</td></tr>
-<tr><th>쓰레기 줍기, 선물, 커피 판매원</th><td>2분 (이어서 하면 10분까지)</td></tr>
-<tr><th><a href="#bath">목욕탕</a></th><td>100분 (유자탕의 날은 150분)</td></tr>
+<tr><th>담배, 치즈, 주스</th><td colspan="5">쓰고 있는 동안</td></tr>
+<tr><th>쓰레기 줍기, 선물<small>1회마다</small></th><td>3분</td><td>4분</td><td>4분</td><td>5분</td><td>5분</td></tr>
+<tr><th>화장실 청소, 커피 판매원</th><td>10분</td><td>11분</td><td>12분</td><td>14분</td><td>15분</td></tr>
+<tr><th>이어서 했을 때의 상한</th><td>10분</td><td>11분</td><td>12분</td><td>14분</td><td>15분</td></tr>
+<tr><th><a href="#bath">목욕탕</a><small>물에 닿기</small></th><td>100분</td><td>110분</td><td>120분</td><td>135분</td><td>150분</td></tr>
+<tr><th>유자탕의 날<small>물에 닿기</small></th><td>150분</td><td>165분</td><td>180분</td><td>203분</td><td>225분</td></tr>
 </tbody>
 </table>
 <p class="note">※ 시간은 <a href="#rank">회원 랭크</a>에 따라 늘어난다.</p>
 <h3 id="occult">오컬트</h3>
-<p>통상 시에만 당첨 확률이 오른다. 합쳐서 최대 1.3배.</p>
-<table>
+<p>통상 시에만 당첨 확률이 오른다. 겹쳤을 때의 상한은 회원 랭크에 따라 올라간다.</p>
+<table class="ranks">
+<thead><tr><th><img class="bi" src="../img/buff_luck.png" width="20" height="20" alt="">트리거</th><th>당첨</th><th class="r0">화이트</th><th class="r1">블루</th><th class="r2">그린</th><th class="r3">레드</th><th class="r4">골드</th></tr></thead>
 <tbody>
-<tr><th>한 모금</th><td>담배에 불을 붙이고 3분</td><td class="n">×1.08</td></tr>
-<tr><th>돌아온 기계</th><td>20초 이상 떠났다가 돌아온 뒤의 보류 8개</td><td class="n">×1.10</td></tr>
-<tr><th>옆 대박</th><td>옆 기계의 대박부터 3분</td><td class="n">×1.08</td></tr>
-<tr><th>갓 빌림</th><td>구슬을 빌리고 1분 30초</td><td class="n">×1.05</td></tr>
-<tr><th>캔</th><td>내용물이 있는 캔을 기계에 놓아 둔 동안</td><td class="n">×1.08</td></tr>
-<tr><th>나눠 줌</th><td>나눈 구슬을 상대가 받고 5분</td><td class="n">×1.15</td></tr>
-<tr><th>우유</th><td><a href="#bath">목욕탕</a>의 우유를 마시고 40분</td><td class="n">×1.05</td></tr>
+<tr><th>한 모금<small>담배에 불 붙이기</small></th><td class="n">×1.08</td><td>5분</td><td>6분</td><td>6분</td><td>7분</td><td>8분</td></tr>
+<tr><th>돌아온 기계<small>20초 이상 떠났다가 돌아오기</small></th><td class="n">×1.10</td><td>5분</td><td>6분</td><td>6분</td><td>7분</td><td>8분</td></tr>
+<tr><th>옆 대박<small>옆 기계가 대박</small></th><td class="n">×1.08</td><td>5분</td><td>6분</td><td>6분</td><td>7분</td><td>8분</td></tr>
+<tr><th>갓 빌림<small>구슬 빌리기</small></th><td class="n">×1.05</td><td>3분</td><td>4분</td><td>4분</td><td>5분</td><td>5분</td></tr>
+<tr><th>캔<small>내용물이 있는 캔을 기계에 놓기</small></th><td class="n">×1.08</td><td colspan="5">놓아 둔 동안</td></tr>
+<tr><th>나눠 줌<small>나눈 구슬을 상대가 받기</small></th><td class="n">×1.15</td><td>7분</td><td>8분</td><td>9분</td><td>10분</td><td>11분</td></tr>
+<tr><th>우유<small><a href="#bath">목욕탕</a>의 우유 마시기</small></th><td class="n">×1.05</td><td>40분</td><td>44분</td><td>48분</td><td>54분</td><td>60분</td></tr>
+<tr class="cap"><th colspan="2">겹쳤을 때의 상한</th><td>×1.30</td><td>×1.32</td><td>×1.34</td><td>×1.37</td><td>×1.40</td></tr>
 </tbody>
 </table>
-<p class="note">※ 가게의 인원이 많을수록 구슬이 헤소에 들어가기 쉽다 (최대 +15%).</p>
+<p class="note"><img class="bi" src="../img/buff_spin.png" width="20" height="20" alt=""> 가게의 인원이 많을수록 구슬이 헤소에 들어가기 쉽다 (최대 +15%).</p>
 
+<p class="note" id="tea">※ <b>가게에서 주는 차</b>를 마시면, 걸려 있는 버프의 남은 시간이 모두 10~15분 늘어난다. 1시간 칠 때마다 1잔 온다.</p>
 <h2 id="bath">목욕탕 (<span lang="ja">みいみい湯</span>, MiiMii-yu)</h2>
 <p>가게 오른쪽 옆. 반다이(카운터)의 <span lang="ja">払う</span>(내기)를 누르면 들어갈 수 있다.</p>
 <table>
