@@ -266,3 +266,11 @@ figure.movie video { display: block; width: 100%; height: auto; background: #000
 .leavemap figure { margin: 0; }
 .leavemap img { width: 100%; height: auto; }
 @media (max-width: 760px) { .leavemap { grid-template-columns: 1fr; } }
+
+/* 訪問者カウンター（トップだけ・2027-01-01） */
+.visit { margin: 8px 0 2px; text-align: center; font-size: 14px; }
+.visit p { margin: 0; }
+#visit-n { display: inline-block; margin: 0 5px; vertical-align: middle; white-space: nowrap; }
+#visit-n span { display: inline-block; width: 17px; margin-right: 1px; padding: 2px 0; background: #1b1b1b; color: #ffa632; font: bold 18px/20px "Courier New", Courier, monospace; text-align: center; }
+#visit-k { margin-top: 2px; font-size: 12px; color: #c9d3ea; }
+#visit-k.visit-hit { color: #ffd76a; font-weight: bold; }
