@@ -258,3 +258,11 @@ th { word-break: keep-all; }
 /* 動画 */
 figure.movie { margin: 8px 0 14px; max-width: 640px; }
 figure.movie video { display: block; width: 100%; height: auto; background: #000; }
+/* 打つのが止まらない範囲 */
+.leavekey { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 10px 0 4px; font-size: 13px; }
+.leavekey i { display: inline-block; width: 14px; height: 14px; margin-right: 5px; vertical-align: -2px; border: 1px solid #777; }
+.leavekey .g { background: #3ccd78; } .leavekey .y { background: #ffcd3c; } .leavekey .k { background: #3c3a42; }
+.leavemap { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 10px; max-width: 860px; margin: 4px 0 12px; }
+.leavemap figure { margin: 0; }
+.leavemap img { width: 100%; height: auto; }
+@media (max-width: 760px) { .leavemap { grid-template-columns: 1fr; } }
