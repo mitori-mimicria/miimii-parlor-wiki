@@ -272,5 +272,11 @@ figure.movie video { display: block; width: 100%; height: auto; background: #000
 .visit p { margin: 0; }
 #visit-n { display: inline-block; margin: 0 5px; vertical-align: middle; white-space: nowrap; }
 #visit-n span { display: inline-block; width: 17px; margin-right: 1px; padding: 2px 0; background: #1b1b1b; color: #ffa632; font: bold 18px/20px "Courier New", Courier, monospace; text-align: center; }
-#visit-k { margin-top: 2px; font-size: 12px; color: #c9d3ea; }
-#visit-k.visit-hit { color: #ffd76a; font-weight: bold; }
+#visit-k { margin-top: 2px; font-size: 12px; color: #ffd76a; font-weight: bold; }
+
+/* 推奨会員ランク（機種性能比較） */
+.cmp td[class^="rk"] { font-weight: bold; border-bottom-width: 3px; }
+.cmp .rk0 { border-bottom-color: #b9bec8; }
+.cmp .rk1 { border-bottom-color: #296bf2; }
+.cmp .rk2 { border-bottom-color: #21a85c; }
+.cmp .rk3 { border-bottom-color: #e02938; }

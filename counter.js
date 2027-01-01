@@ -11,8 +11,7 @@
     for (i = 0; i < t.length; i++) { s = document.createElement("span"); s.textContent = t.charAt(i); num.appendChild(s); }
     if (n % 100 === 0 || (n > 99 && /^(\d)\1+$/.test(String(n))) || n === 1234 || n === 12345) {
       var k = document.getElementById("visit-k");
-      k.textContent = k.getAttribute("data-hit");
-      k.className = "visit-hit";
+      k.hidden = false;
     }
     box.hidden = false;
   }
